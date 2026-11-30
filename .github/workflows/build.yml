@@ -1,0 +1,107 @@
+name: Build Android APK
+
+on:
+  # يشتغل تلقائياً عند رفع أو تعديل أي ملف على الفرع الرئيسي
+  push:
+    branches:
+      - main
+      - master
+  # يسمح لك بتشغيل البناء يدوياً في أي وقت من تبويب Actions
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. سحب ملفات المستودع
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # 2. تثبيت Java 17 المطلوبة لبناء تطبيقات أندرويد الحديثة
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
+      # 3. تجهيز Gradle (كبديل احتياطي إذا كان gradlew ناقصاً)
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      # 4. البحث عن أي ملف .zip في المستودع وفك ضغطه تلقائياً
+      - name: Find and Unzip Project
+        run: |
+          ZIP_FILE=$(find . -maxdepth 1 -type f -iname "*.zip" | head -n 1)
+          if [ -z "$ZIP_FILE" ]; then
+            echo "ERROR: No .zip file found in repository root."
+            ls -la
+            exit 1
+          fi
+          echo "Found zip file: $ZIP_FILE"
+          mkdir -p extracted_project
+          unzip -o "$ZIP_FILE" -d extracted_project
+
+      # 5. اكتشاف مسار المشروع الحقيقي وبناء ملف APK
+      - name: Locate Project and Build APK
+        run: |
+          # البحث عن جذر المشروع عبر settings.gradle أولاً ثم build.gradle
+          GRADLE_FILE=$(find extracted_project -maxdepth 4 \( -name "settings.gradle" -o -name "settings.gradle.kts" \) | awk '{ print length, $0 }' | sort -n | cut -d" " -f2- | head -n 1)
+          if [ -z "$GRADLE_FILE" ]; then
+            GRADLE_FILE=$(find extracted_project -maxdepth 4 \( -name "build.gradle" -o -name "build.gradle.kts" \) | awk '{ print length, $0 }' | sort -n | cut -d" " -f2- | head -n 1)
+          fi
+
+          if [ -z "$GRADLE_FILE" ]; then
+            echo "ERROR: No Android Gradle project (build.gradle) found inside the zip!"
+            echo "Extracted contents:"
+            find extracted_project -maxdepth 3
+            exit 1
+          fi
+
+          PROJECT_DIR=$(dirname "$GRADLE_FILE")
+          echo "Project directory detected: $PROJECT_DIR"
+          cd "$PROJECT_DIR"
+
+          # حذف local.properties القديم وربط مسار Android SDK الخاص بالسيرفر
+          rm -f local.properties
+          if [ -n "$ANDROID_HOME" ]; then
+            echo "sdk.dir=$ANDROID_HOME" > local.properties
+          fi
+
+          # قبول تراخيص Android SDK تلقائياً
+          if [ -n "$ANDROID_HOME" ] && [ -x "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" ]; then
+            yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null 2>&1 || true
+          fi
+
+          # البناء عبر gradlew إن وجد بالكامل، وإلا عبر gradle المثبت
+          if [ -f "./gradlew" ] && [ -f "./gradle/wrapper/gradle-wrapper.jar" ]; then
+            echo "Building with ./gradlew..."
+            sed -i 's/\r$//' gradlew
+            chmod +x gradlew
+            ./gradlew assembleDebug --no-daemon --stacktrace
+          else
+            echo "gradlew or gradle-wrapper.jar missing, building with system gradle..."
+            gradle assembleDebug --no-daemon --stacktrace
+          fi
+
+      # 6. التأكد من نجاح إنتاج ملف APK
+      - name: Verify APK Output
+        run: |
+          APK_FILES=$(find extracted_project -type f -name "*.apk")
+          if [ -z "$APK_FILES" ]; then
+            echo "ERROR: Build finished but no .apk file was generated."
+            exit 1
+          fi
+          echo "Generated APK(s):"
+          echo "$APK_FILES"
+
+      # 7. رفع ملف APK لتحميله من قسم Artifacts
+      - name: Upload APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-debug-apk
+          path: extracted_project/**/build/outputs/apk/**/*.apk
+          if-no-files-found: error
+          
