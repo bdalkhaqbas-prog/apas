@@ -1,0 +1,6 @@
+{
+  "name": "إيماء",
+  "description": "تحكّم بهاتفك بحركات يدك أمام الكاميرا الأمامية وبأوامرك الصوتية بالعربية بدون لمس الشاشة فوق أي تطبيق.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

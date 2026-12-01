@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">إيماء</string>
+    <string name="app_tagline">تحكّم بهاتفك بحركات يدك ووجهك وصوتك</string>
+    <string name="tile_label">إيماء</string>
+    <string name="accessibility_service_label">خدمة التحكم بإيماء</string>
+    <string name="accessibility_service_description">تمكّن تطبيق «إيماء» من تنفيذ التمرير والنقر ولقطات الشاشة وعرض تنبيهات عائمة فوق التطبيقات مثل تيك توك وإنستغرام ويوتيوب بناءً على حركاتك وأوامرك الصوتية. لا يتم تسجيل أو إرسال أي محتوى من شاشتك.</string>
+
+    <!-- Minimal Foreground Notification -->
+    <string name="notification_channel_name">خدمة إيماء</string>
+    <string name="notification_channel_desc">إشعار مصغّر للتحكم بخدمة إيماء</string>
+    <string name="notification_title_active">إيماء يعمل</string>
+    <string name="notification_title_paused">إيماء متوقف مؤقتاً</string>
+    <string name="notification_body_active">التحكم بالحركة والصوت نشط محلياً</string>
+    <string name="notification_body_paused">تم الإيقاف المؤقت</string>
+    <string name="notification_body_waiting_app">بانتظار تطبيق مختار</string>
+    <string name="notification_action_pause">إيقاف مؤقت</string>
+    <string name="notification_action_resume">استئناف</string>
+    <string name="notification_action_stop">إيقاف</string>
+
+    <!-- Bottom Tab Bar -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_gestures">الإيماءات</string>
+    <string name="nav_my_gestures">إيماءاتي</string>
+    <string name="nav_lab">المختبر</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Common -->
+    <string name="now_label">الآن</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="done">تم</string>
+    <string name="next">التالي</string>
+    <string name="back">رجوع</string>
+    <string name="delete">حذف</string>
+    <string name="rename">إعادة تسمية</string>
+    <string name="test">تجربة</string>
+    <string name="grant">منح</string>
+    <string name="enabled">مفعّل</string>
+    <string name="disabled">معطّل</string>
+    <string name="reset_defaults">الافتراضي</string>
+    <string name="privacy_notice_short">محلي بالكامل — لا تُحفظ ولا تُرسل أي صورة</string>
+
+    <!-- Engine Status -->
+    <string name="status_active">يعمل الآن</string>
+    <string name="status_paused">متوقف مؤقتاً</string>
+    <string name="status_stopped">اضغط للتشغيل</string>
+    <string name="status_waiting_app">بانتظار تطبيق</string>
+    <string name="status_listening">جارٍ الاستماع...</string>
+
+    <!-- iPhone-style Banners -->
+    <string name="banner_movement_captured">تم التقاط حركة</string>
+    <string name="banner_convert_to_gesture">تحويل إلى إيماءة</string>
+    <string name="banner_service_started">تم تشغيل إيماء</string>
+    <string name="banner_service_started_sub">المستشعر يعمل محلياً فوق التطبيقات</string>
+    <string name="banner_service_stopped">تم إيقاف إيماء</string>
+    <string name="banner_service_stopped_sub">تم إغلاق الكاميرا والميكروفون</string>
+    <string name="banner_service_paused">تم الإيقاف المؤقت</string>
+    <string name="banner_service_paused_sub">اضغط استئناف للمتابعة</string>
+    <string name="banner_permission_needed">صلاحية مطلوبة</string>
+    <string name="banner_a11y_required_sub">فعّل خدمة إمكانية الوصول لتنفيذ هذا الأمر</string>
+    <string name="banner_mic_required_sub">يرجى منح صلاحية الميكروفون أولاً</string>
+    <string name="banner_cam_or_mic_required_sub">امنح صلاحية الكاميرا أو الميكروفون للتشغيل</string>
+    <string name="banner_volume_raised">تم رفع الصوت</string>
+    <string name="banner_volume_lowered">تم خفض الصوت</string>
+    <string name="banner_volume_muted">تم كتم الصوت</string>
+    <string name="banner_volume_unmuted">تم إلغاء كتم الصوت</string>
+    <string name="banner_gesture_saved">تم حفظ الإيماءة</string>
+
+    <!-- Built-in Hand Gestures -->
+    <string name="gesture_palm_up_title">كف مفتوحة للأعلى</string>
+    <string name="gesture_palm_up_desc">حرّك كفّك المفتوحة بسرعة للأعلى</string>
+    <string name="gesture_palm_down_title">كف مفتوحة للأسفل</string>
+    <string name="gesture_palm_down_desc">حرّك كفّك المفتوحة بسرعة للأسفل</string>
+    <string name="gesture_thumb_up_title">إبهام للأعلى</string>
+    <string name="gesture_thumb_up_desc">ثبّت الإبهام للأعلى لتنفيذ تدريجي</string>
+    <string name="gesture_thumb_down_title">إبهام للأسفل</string>
+    <string name="gesture_thumb_down_desc">ثبّت الإبهام للأسفل لتنفيذ تدريجي</string>
+    <string name="gesture_fist_title">قبضة مغلقة</string>
+    <string name="gesture_fist_desc">أغلق يدك بإحكام أمام الكاميرا</string>
+    <string name="gesture_victory_title">علامة النصر</string>
+    <string name="gesture_victory_desc">ارفع السبابة والوسطى معاً</string>
+    <string name="gesture_iloveyou_title">إبهام وسبابة وخنصر</string>
+    <string name="gesture_iloveyou_desc">لقطة شاشة فورية (أندرويد 9+)</string>
+    <string name="gesture_pointing_up_title">إصبع واحد مرفوع</string>
+    <string name="gesture_pointing_up_desc">ارفع السبابة لبدء الاستماع الصوتي</string>
+
+    <!-- Face Triggers -->
+    <string name="face_blink">رمشة عين</string>
+    <string name="face_double_blink">رمشتان متتاليتان</string>
+    <string name="face_wink_left">غمزة بالعين اليسرى</string>
+    <string name="face_wink_right">غمزة بالعين اليمنى</string>
+    <string name="face_mouth_open">فتح الفم</string>
+    <string name="face_smile">ابتسامة</string>
+    <string name="face_eyebrow_raise">رفع الحاجبين</string>
+    <string name="face_kiss">قبلة (ضم الشفتين)</string>
+    <string name="face_cheek_puff">نفخ الخدين</string>
+    <string name="face_tongue_out">إخراج اللسان</string>
+    <string name="face_head_turn_left">إدارة الرأس لليسار</string>
+    <string name="face_head_turn_right">إدارة الرأس لليمين</string>
+    <string name="face_head_nod">إيماءة الرأس للأسفل</string>
+    <string name="face_custom_freeform">حركة مخصصة</string>
+    <string name="modality_face">الوجه</string>
+    <string name="modality_hand">اليد</string>
+
+    <!-- Actions -->
+    <string name="action_next_video">الفيديو التالي</string>
+    <string name="action_prev_video">الفيديو السابق</string>
+    <string name="action_volume_up">رفع الصوت</string>
+    <string name="action_volume_down">خفض الصوت</string>
+    <string name="action_mute_toggle">كتم / إلغاء كتم الصوت</string>
+    <string name="action_play_pause">تشغيل / إيقاف الفيديو</string>
+    <string name="action_like">إعجاب (نقرتان)</string>
+    <string name="action_screenshot">لقطة شاشة</string>
+    <string name="action_start_voice">بحث واستماع صوتي</string>
+    <string name="action_nav_back">رجوع</string>
+    <string name="action_nav_home">الشاشة الرئيسية</string>
+    <string name="action_open_app">فتح تطبيق محدد</string>
+    <string name="action_tap_point">نقر في نقطة مختارة</string>
+    <string name="action_swipe_point">سحب من نقطة مختارة</string>
+    <string name="action_none">معطّل</string>
+
+    <!-- Home Screen -->
+    <string name="home_subtitle">تحكّم بدون لمس فوق أي تطبيق</string>
+    <string name="home_a11y_enabled">إمكانية الوصول مفعّلة</string>
+    <string name="home_a11y_disabled">فعّل إمكانية الوصول</string>
+    <string name="home_perm_banner_title">الكاميرا والميكروفون مطلوبان</string>
+    <string name="home_perm_banner_sub">لتتبّع إيماءات اليد والوجه والأوامر الصوتية محلياً</string>
+    <string name="home_hint_active">ارفع يدك أو وجّه نظرك أمام الكاميرا الأمامية</string>
+    <string name="home_hint_waiting">في انتظار الدخول إلى أحد التطبيقات المختارة</string>
+    <string name="home_hint_paused">الخدمة متوقفة مؤقتاً — اضغط استئناف للمتابعة</string>
+    <string name="home_hint_stopped">اضغط الزر لتشغيل التحكم بالحركة والصوت</string>
+    <string name="home_voice_btn">أمر صوتي</string>
+    <string name="home_voice_listening">يستمع الآن...</string>
+    <string name="home_pause_btn">إيقاف مؤقت</string>
+    <string name="home_resume_btn">استئناف</string>
+    <string name="home_privacy_card_title">خصوصية كاملة</string>
+    <string name="home_privacy_card_sub">معالجة أرقام فقط — لا صور تُحفظ</string>
+    <string name="home_scope_all_title">جميع التطبيقات</string>
+    <string name="home_scope_filtered_title">تطبيقات محددة</string>
+    <string name="home_scope_all_sub">تيك توك، إنستغرام، يوتيوب والمزيد</string>
+    <string name="home_scope_filtered_sub">نشط داخل %1$d تطبيقات</string>
+    <string name="home_quick_gestures_title">الإيماءات السريعة</string>
+    <string name="home_customize_all">تخصيص</string>
+    <string name="home_recent_title">النشاط الأخير</string>
+    <string name="home_recent_empty_title">لا توجد أوامر منفّذة بعد</string>
+    <string name="home_recent_empty_sub">شغّل «إيماء» أو جرّب حركات اليد والوجه في المختبر</string>
+    <string name="home_you_said">قلت: «%1$s»</string>
+    <string name="home_reply_prefix">الرد: %1$s</string>
+
+    <!-- Gestures Screen -->
+    <string name="gestures_title">الإيماءات</string>
+    <string name="gestures_subtitle">أعد تعيين أي إيماءة لأي أمر تريده</string>
+    <string name="gestures_map_sheet_title">تخصيص: %1$s</string>
+    <string name="gestures_map_sheet_sub">اختر الأمر الذي ينفّذ عند رصد هذه الإيماءة</string>
+    <string name="voice_section_title">الأوامر الصوتية بالعربية</string>
+    <string name="voice_section_sub">ارفع إصبعاً واحداً أو اضغط زر الصوت ثم تحدّث</string>
+    <string name="voice_cmd_volume">«رفع الصوت» / «خفض الصوت» / «كتم»</string>
+    <string name="voice_cmd_volume_desc">تعديل مستوى وسائط الهاتف فوراً</string>
+    <string name="voice_cmd_nav">«التالي» / «السابق»</string>
+    <string name="voice_cmd_nav_desc">التنقل بين مقاطع الفيديو</string>
+    <string name="voice_cmd_media">«إيقاف» / «تشغيل»</string>
+    <string name="voice_cmd_media_desc">إيقاف أو استئناف العرض الحالي</string>
+    <string name="voice_cmd_search">«ابحث عن ...»</string>
+    <string name="voice_cmd_search_desc">فتح بحث Google بالكلمة المطلوبة</string>
+    <string name="voice_cmd_open">«افتح ...»</string>
+    <string name="voice_cmd_open_desc">تشغيل أي تطبيق مثبّت بالاسم</string>
+    <string name="voice_cmd_time">«كم الساعة؟»</string>
+    <string name="voice_cmd_time_desc">إجابة صوتية بالوقت الحالي</string>
+    <string name="voice_cmd_battery">«كم البطارية؟»</string>
+    <string name="voice_cmd_battery_desc">قراءة نسبة الشحن وحالة الشاحن</string>
+    <string name="voice_try_now">جرّب أمراً صوتياً الآن</string>
+
+    <!-- My Gestures Screen (إيماءاتي) -->
+    <string name="my_gestures_title">إيماءاتي</string>
+    <string name="my_gestures_subtitle">ابتكر إيماءات مخصصة بالوجه أو اليد</string>
+    <string name="my_gestures_empty_title">لم تنشئ إيماءات مخصصة بعد</string>
+    <string name="my_gestures_empty_sub">اضغط زر الإضافة لتسجيل أي حركة وجه أو يد مثل الرمشة أو الغمزة أو رفع الحاجبين أو وضعية يد خاصة بك</string>
+    <string name="my_gestures_add_cta">إضافة إيماءة جديدة</string>
+    <string name="my_gestures_rename_title">إعادة تسمية الإيماءة</string>
+    <string name="my_gestures_name_hint">اسم الإيماءة</string>
+    <string name="my_gestures_supported_face_title">حركات الوجه المدعومة</string>
+    <string name="my_gestures_supported_hand_title">حركات اليد المخصصة</string>
+    <string name="my_gestures_test_active">وضع الاختبار المباشر: %1$s</string>
+    <string name="my_gestures_test_matched">تطابقت الإيماءة بنجاح</string>
+    <string name="my_gestures_only_numbers_note">يُحفظ التسلسل الرقمي فقط — لا تُحفظ أي صور</string>
+
+    <!-- Custom Gesture Creator Flow -->
+    <string name="creator_step_capture_title">حرّك أي جزء من جسمك أمام الكاميرا</string>
+    <string name="creator_step_capture_sub">يدك، أصابعك، ذراعك، رأسك، وجهك، كتفاك، ساقاك، أو أي جسم أمام الكاميرا</string>
+    <string name="creator_step_repeat_title">كرّر الحركة 3 مرات للتدريب</string>
+    <string name="creator_step_repeat_sub">التكرار %1$d من 3 — كرّر نفس الحركة بثبات</string>
+    <string name="creator_step_repeat_done">تم تسجيل 3 تكرارات بنجاح</string>
+    <string name="creator_step_configure_title">سمِّ الإيماءة واختر الأمر</string>
+    <string name="creator_step_configure_sub">اختر اسماً واضحاً والأمر الذي يُنفّذ تلقائياً</string>
+    <string name="creator_pick_app">اختر التطبيق</string>
+    <string name="creator_pick_point">حدّد نقطة على الشاشة</string>
+    <string name="creator_pick_swipe">اسحب لتحديد مسار السحب</string>
+    <string name="creator_point_selected">النقطة المحدّدة: (%1$d%%، %2$d%%)</string>
+    <string name="creator_swipe_selected">من (%1$d%%، %2$d%%) إلى (%3$d%%، %4$d%%)</string>
+    <string name="creator_save_gesture">حفظ الإيماءة</string>
+    <string name="creator_record_sample_manual">تسجيل التكرار يدوياً</string>
+    <string name="creator_detected_prefix">تم رصد: %1$s</string>
+    <string name="creator_choose_preset_hint">أو اختر حركة سريعة:</string>
+    <string name="creator_camera_needed">امنح صلاحية الكاميرا لالتقاط حركاتك</string>
+    <string name="creator_parts_title">الأجزاء المفعّلة في الإيماءة</string>
+    <string name="creator_parts_toggle_btn">الأجزاء (%1$d)</string>
+    <string name="creator_parts_none_selected">فعّل جزءاً واحداً على الأقل</string>
+    <string name="creator_consistency_title">دقة التطابق بين التكرارات</string>
+    <string name="creator_consistency_good">تطابق ممتاز (%1$d%%)</string>
+    <string name="creator_consistency_low_title">التكرارات مختلفة كثيراً (%1$d%%)</string>
+    <string name="creator_consistency_low_sub">يرجى إعادة تسجيل الحركة 3 مرات بنفس الأسلوب للحصول على دقة عالية</string>
+    <string name="creator_retry_recording">إعادة التسجيل</string>
+    <string name="creator_continue_anyway">متابعة على أي حال</string>
+    <string name="creator_duplicate_warning_title">تشابه مع إيماءة موجودة</string>
+    <string name="creator_duplicate_warning_sub">هذه الحركة قريبة جداً من «%1$s» وقد تتداخل معها</string>
+    <string name="creator_treat_both_hands_title">معاملة اليدين كيد واحدة</string>
+    <string name="creator_treat_both_hands_sub">تعمل الإيماءة باليد اليمنى أو اليسرى بنفس الأمر</string>
+    <string name="creator_static_pose_badge">وضعية ثابتة</string>
+    <string name="creator_dynamic_move_badge">حركة ديناميكية</string>
+    <string name="creator_free_motion_badge">حركة حرة (كائن)</string>
+    <string name="creator_default_name_template">حركة %1$s</string>
+    <string name="creator_hold_or_move_hint">تتحرك الأجزاء المضيئة تلقائياً على الهيكل</string>
+
+    <!-- Body Part Names -->
+    <string name="part_right_hand">اليد اليمنى</string>
+    <string name="part_left_hand">اليد اليسرى</string>
+    <string name="part_fingers">الأصابع</string>
+    <string name="part_arms">الذراعان</string>
+    <string name="part_right_arm">الذراع اليمنى</string>
+    <string name="part_left_arm">الذراع اليسرى</string>
+    <string name="part_head">الرأس</string>
+    <string name="part_face_expression">تعابير الوجه</string>
+    <string name="part_shoulders_torso">الكتفان والجذع</string>
+    <string name="part_legs">الساقان</string>
+    <string name="part_free_motion">حركة حرة</string>
+    <string name="modality_body">الجسم</string>
+    <string name="modality_free_motion">حركة حرة</string>
+    <string name="my_gestures_supported_body_title">الحركات المدعومة: الجسم الكامل واليد والوجه</string>
+
+
+    <!-- Lab Screen -->
+    <string name="lab_title">المختبر</string>
+    <string name="lab_subtitle">معاينة حية لهيكل اليد وملامح الوجه</string>
+    <string name="lab_hand_detected">يد مكتشفة</string>
+    <string name="lab_face_detected">وجه مكتشف</string>
+    <string name="lab_waiting">بانتظار الحركة</string>
+    <string name="lab_camera_title">امنح صلاحية الكاميرا لتجربة المختبر</string>
+    <string name="lab_camera_sub">معاينة حية لهيكل اليد وقياسات الوجه محلياً بدون حفظ صور</string>
+    <string name="lab_enable_camera">تفعيل الكاميرا</string>
+    <string name="lab_voice_title">اختبار الأوامر الصوتية</string>
+    <string name="lab_voice_hint">جرّب: «كم الساعة؟» أو «كم البطارية؟»</string>
+    <string name="lab_try_btn">جرّب</string>
+    <string name="lab_face_metrics_title">تعابير الوجه الحية</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_subtitle">المظهر، الحساسية، والتطبيقات المختارة</string>
+    <string name="settings_section_appearance">المظهر</string>
+    <string name="settings_theme_mode">السمة</string>
+    <string name="settings_theme_dark">داكن</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_auto">تلقائي</string>
+    <string name="settings_amoled_title">أسود AMOLED نقي</string>
+    <string name="settings_amoled_sub">في الوضع الداكن لتوفير البطارية</string>
+    <string name="settings_section_apps">تصفية التطبيقات</string>
+    <string name="settings_app_filter_title">التفعيل في تطبيقات محددة فقط</string>
+    <string name="settings_app_filter_all">يعمل فوق جميع التطبيقات</string>
+    <string name="settings_app_filter_count">محدّد على %1$d تطبيقات</string>
+    <string name="settings_choose_apps">اختيار التطبيقات (%1$d)</string>
+    <string name="settings_section_detection">الدقة والاستجابة</string>
+    <string name="settings_sensitivity">حساسية الإيماءات</string>
+    <string name="settings_sens_low">منخفضة</string>
+    <string name="settings_sens_balanced">متوازنة</string>
+    <string name="settings_sens_high">عالية</string>
+    <string name="settings_cooldown">الفاصل الزمني بين الأوامر</string>
+    <string name="settings_section_feedback">التنبيهات اللمسية والصوتية</string>
+    <string name="settings_haptic_title">اهتزاز خفيف عند التنفيذ</string>
+    <string name="settings_haptic_sub">استجابة لمسية ناعمة لتأكيد الأمر</string>
+    <string name="settings_sound_title">صوت تنبيه</string>
+    <string name="settings_sound_sub">نغمة قصيرة عند التعرّف على الحركة</string>
+    <string name="settings_section_system">النظام والخصوصية</string>
+    <string name="settings_a11y_title">خدمة إمكانية الوصول</string>
+    <string name="settings_a11y_active">مفعّلة وجاهزة للتنفيذ والتنبيهات العائمة</string>
+    <string name="settings_a11y_inactive">اضغط لشرح خطوات التفعيل</string>
+    <string name="settings_qs_title">بلاطة الإعدادات السريعة</string>
+    <string name="settings_qs_sub">أضف بلاطة «إيماء» من لوحة الإشعارات للتشغيل السريع</string>
+    <string name="settings_replay_onboarding">إعادة عرض الترحيب والصلاحيات</string>
+    <string name="settings_replay_sub">مراجعة خطوات الإعداد في أي وقت</string>
+    <string name="settings_privacy_full">تعمل الكاميرا ونماذج MediaPipe محلياً داخل جهازك فقط. تُخزّن الإيماءات المخصصة كأرقام مجردة ولا تُحفظ أو تُرفع أي صور أبداً.</string>
+    <string name="settings_app_picker_title">اختر التطبيقات المسموحة</string>
+    <string name="settings_app_picker_sub">تعمل الإيماءات فقط أثناء فتح أحد هذه التطبيقات</string>
+    <string name="settings_app_search_hint">ابحث عن تطبيق...</string>
+    <string name="settings_video_badge">فيديو</string>
+
+    <!-- Accessibility Guide Sheet -->
+    <string name="accessibility_guide_title">تفعيل خدمة إمكانية الوصول</string>
+    <string name="accessibility_guide_sub">للتحكم والتنبيهات العائمة فوق تيك توك وإنستغرام ويوتيوب</string>
+    <string name="accessibility_step_1">اضغط الزر بالأسفل لفتح إعدادات إمكانية الوصول في هاتفك.</string>
+    <string name="accessibility_step_2">اختر «التطبيقات المثبّتة» ثم «خدمة التحكم بإيماء».</string>
+    <string name="accessibility_step_3">فعّل المفتاح ثم ارجع إلى إيماء لتبدأ بالتحكم فوراً.</string>
+    <string name="accessibility_privacy_note">تُستخدم الخدمة فقط للتمرير والنقر ولقطة الشاشة والتنبيه العائم. لا يتم قراءة أو إرسال أي محتوى خاص.</string>
+    <string name="open_accessibility_settings">فتح إعدادات إمكانية الوصول</string>
+    <string name="review_accessibility_settings">مراجعة إعدادات إمكانية الوصول</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">تخطي للصلاحيات</string>
+    <string name="onboarding_start">ابدأ استخدام إيماء</string>
+    <string name="onboarding_page1_title">تحكّم باليد والوجه بدون لمس</string>
+    <string name="onboarding_page1_desc">قلّب الفيديوهات، ارفع الصوت، أعجب بالمقاطع، أو ابتكر إيماءاتك الخاصة بحركة عينك أو وجهك أو يدك أمام الكاميرا الأمامية.</string>
+    <string name="onboarding_page2_title">أوامر صوتية ذكية بالعربية</string>
+    <string name="onboarding_page2_desc">ارفع إصبعاً واحداً ليبدأ إيماء بالاستماع الفوري وينفّذ أوامرك أو يجيبك بصوت واضح وتنبيه عائم أنيق.</string>
+    <string name="onboarding_page3_title">تجهيز الصلاحيات</string>
+    <string name="onboarding_page3_desc">نطلب كل صلاحية لسبب محدد وواضح لعمل إيماء بأمان كامل:</string>
+    <string name="perm_camera_title">1. الكاميرا الأمامية</string>
+    <string name="perm_camera_reason">للتعرّف على حركات يدك ووجهك محلياً دون حفظ أو إرسال أي صور.</string>
+    <string name="perm_camera_cta">منح صلاحية الكاميرا</string>
+    <string name="perm_mic_title">2. الميكروفون</string>
+    <string name="perm_mic_reason">لفهم أوامرك الصوتية بالعربية عند تفعيل الاستماع.</string>
+    <string name="perm_mic_cta">منح صلاحية الميكروفون</string>
+    <string name="perm_notif_title">3. الإشعارات</string>
+    <string name="perm_notif_reason">لعرض إشعار مصغّر يتيح الإيقاف المؤقت والإيقاف السريع.</string>
+    <string name="perm_notif_cta">تفعيل الإشعارات</string>
+    <string name="perm_a11y_title">خدمة إمكانية الوصول</string>
+    <string name="perm_a11y_reason">لتنفيذ السحب والنقر ولقطة الشاشة وإظهار التنبيهات العائمة فوق التطبيقات.</string>
+    <string name="perm_a11y_cta">شرح وتفعيل الخدمة</string>
+    <string name="perm_granted_label">تم التفعيل بنجاح</string>
+
+    <!-- Runtime Messages -->
+    <string name="waiting_for_movement">بانتظار حركة اليد أو الوجه...</string>
+    <string name="hand_detected_label">تم رصد اليد</string>
+    <string name="open_palm_hint">كف مفتوحة — حرّك للأعلى أو للأسفل</string>
+    <string name="voice_not_available">التعرّف الصوتي غير متاح على هذا الجهاز</string>
+    <string name="voice_error_no_match">لم أفهم الأمر الصوتي</string>
+    <string name="voice_error_timeout">انتهى وقت الاستماع</string>
+    <string name="voice_error_network">تأكد من الاتصال للتعرّف الصوتي</string>
+    <string name="voice_error_generic">تعذّر الاستماع حالياً</string>
+    <string name="voice_speak_hint">تحدّث بأمرك بالعربية</string>
+    <string name="source_hand_gesture">إيماءة يد</string>
+    <string name="source_custom_gesture">إيماءة مخصصة</string>
+    <string name="source_voice">أمر صوتي</string>
+</resources>
